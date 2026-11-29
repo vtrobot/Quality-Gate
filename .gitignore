@@ -1,0 +1,42 @@
+# Segredos e credenciais (o repositório remoto é PÚBLICO)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+credenciais*
+secrets*
+*_secret*
+# n8n: exportações de credenciais e dados locais
+03_DESENVOLVIMENTO/n8n/credentials*.json
+.n8n/
+
+# Material de terceiros (não redistribuir no pacote de replicação)
+MATERIAL/
+ARTIGOS/
+proposta/
+*.mp3
+# Materiais da disciplina (UNINTER) soltos na raiz
+/Data das Postagens*.pdf
+/INFORMACOES GERAIS SOBRE POSTAGEM*.pdf
+/Instrucoes para Desenvolvimento_TCC*.pdf
+/TCC- AULA de ORIENTACAO*.pdf
+/Temas para TCC.pdf
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
+.ipynb_checkpoints/
+# Node
+node_modules/
+
+# Office temporários
+~$*
+*.tmp
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
